@@ -1,0 +1,4 @@
+[submodule "realm-kotlin"]
+	path = realm-kotlin
+	url = https://github.com/menol/realm-kotlin.git
+	branch = feat/harmonyos-ohos-support
